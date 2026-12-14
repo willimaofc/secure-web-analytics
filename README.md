@@ -1,5 +1,9 @@
 # Secure Web Analytics
 
+![Secure Web Analytics: painel demonstrativo do Umami](./assets/banner.png)
+
+*Dados ilustrativos; não representam tráfego real.*
+
 > Plataforma de Web Analytics self-hosted com foco em segurança, privacidade e soberania de dados.
 
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-orange) ![ARM64](https://img.shields.io/badge/architecture-ARM64-blue)
